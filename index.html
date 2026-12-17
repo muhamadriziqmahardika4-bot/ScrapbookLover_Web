@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>for Naysa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css?v=11" />
+</head>
+<body class="mode3d">
+
+  <!-- ============ INTRO: chandelier ============ -->
+  <section id="intro">
+    <div id="chandelier-wrap"></div>
+    <div id="intro-hint">tap the candles</div>
+    <button id="help-intro" class="help-btn">Help</button>
+  </section>
+
+  <!-- ============ BOOK ============ -->
+  <section id="scene" aria-hidden="true">
+    <div id="bunting"></div>
+    <div id="lilies"></div>
+
+    <header class="topbar">
+      <button id="btn-download" class="pill light">Download</button>
+      <div class="toggle" id="viewtoggle">
+        <button data-mode="flat">Flat</button>
+        <button data-mode="3d" class="on">3D</button>
+      </div>
+    </header>
+
+    <div id="stage">
+      <div id="bookwrap">
+        <div id="book">
+          <div class="side left" id="sideL"><div class="block"><div class="board"></div><div class="edge e-outer"></div><div class="edge e-top"></div><div class="edge e-bottom"></div><div class="edge e-spine"></div></div><div class="page"></div></div>
+          <div class="side right" id="sideR"><div class="block"><div class="board"></div><div class="edge e-outer"></div><div class="edge e-top"></div><div class="edge e-bottom"></div><div class="edge e-spine"></div></div><div class="page"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="rotate-hint">drag the book to rotate it · double-tap to reset</div>
+
+    <footer class="bottombar">
+      <div class="bb-left">
+        <button id="btn-heart" class="heart-btn" aria-label="love"><svg viewBox="0 0 100 100"><use href="#s-heart"/></svg></button>
+        <button id="btn-more" class="pill pink">There's more here</button>
+      </div>
+      <nav class="pager">
+        <button id="prev" aria-label="previous">‹</button>
+        <span id="pagelabel">Cover</span>
+        <button id="next" aria-label="next">›</button>
+      </nav>
+      <button class="help-btn" id="help-book">Help</button>
+    </footer>
+  </section>
+
+  <!-- zoomed page -->
+  <div id="zoom" class="overlay" hidden>
+    <button class="close" data-close>×</button>
+    <div class="zoom-page"></div>
+  </div>
+
+  <!-- photo card -->
+  <div id="card" class="overlay" hidden>
+    <div class="photo-card">
+      <button class="close small" data-close>×</button>
+      <img alt="" />
+      <small class="pc-label"></small>
+      <h4 class="pc-title"></h4>
+      <em class="pc-sub"></em>
+    </div>
+  </div>
+
+  <!-- help -->
+  <div id="help" class="overlay" hidden>
+    <div class="help-card">
+      <button class="close small" data-close>×</button>
+      <h4>How to open it</h4>
+      <p>Light every candle on the chandelier, then tap to open the book.</p>
+      <p>Use ‹ › or swipe to turn the pages. Tap a page to look closer, and tap any photo to see it.</p>
+      <p>The last pages have a little song, a map, and some flowers.</p>
+    </div>
+  </div>
+
+  <div id="hearts"></div>
+
+  <script src="config.js?v=11"></script>
+  <script src="stickers.js?v=11"></script>
+  <script src="pages.js?v=11"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="app.js?v=11" defer></script>
+</body>
+</html>
