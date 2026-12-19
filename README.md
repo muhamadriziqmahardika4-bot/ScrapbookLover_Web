@@ -1,4 +1,4 @@
-# Scrapbook untuk Naysa 🌸
+# Scrapbook 
 
 Hadiah digital dari **Keenan** untuk **Naysa**:
 
